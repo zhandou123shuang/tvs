@@ -1,7 +1,5 @@
 # 时变季节分解的可信度：无泄漏评测框架与可解释参照系（研究项目）
 
-本目录包含研究方案、完整论文手稿、代码、扩展后的实验数据、原始结果与图表。英文翻译与 International Journal of Forecasting 的 LaTeX 项目位于 `ijf-latex/`（`main.tex`、`references.bib`、图表与 `elsarticle` 模板文件）。
-
 ## 目录结构
 
 ```
