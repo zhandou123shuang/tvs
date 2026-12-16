@@ -1,0 +1,23 @@
+# Optional deep / foundation-model baselines (Python 3.12, CPU)
+torch>=2.6
+chronos-forecasting==2.3.2
+transformers==4.46.3
+tokenizers==0.20.3
+huggingface-hub==0.26.2
+safetensors>=0.4.5
+accelerate>=1.1.1
+einops>=0.7.0
+regex
+PyYAML
+psutil
+packaging
+click
+tqdm
+requests
+urllib3
+certifi
+idna
+charset-normalizer
+filelock
+fsspec
+typing-extensions
