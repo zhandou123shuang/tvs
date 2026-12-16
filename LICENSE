@@ -1,1 +1,12 @@
-
+\textbf{Code.} The complete implementation is openly available at
+\url{https://github.com/zhandou123shuang/tvs}. The repository contains the
+core estimator and all baselines, hyper-parameter fitting, the
+future-perturbation invariance test and the all-baseline audit of
+Appendix~\ref{app:protocol}, the sensitivity and Diebold--Mariano scripts, and
+the scripts that regenerate every table and figure of this paper. Its
+\texttt{README.md} maps each table and figure to the script and the command
+that produces it, and \texttt{requirements.txt} records the Python environment
+used. The exact version underlying the results reported here is tagged
+\texttt{v1.0-submission} (commit \texttt{abc1234}). The repository may continue
+to evolve after publication; the tagged version is the one that reproduces the
+numbers in this paper.
